@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Garden · planting planner</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#2a3f22" stroke="#9fd6f0" stroke-width="1.5"/>
+        <path d="M24 40 V22" stroke="#3b5d2a" stroke-width="3" stroke-linecap="round"/>
+        <path d="M24 26 C12 26 9 16 10 10 C20 10 25 16 24 26Z" fill="#5aa64a"/>
+        <path d="M24 22 C32 22 38 15 38 8 C29 8 24 13 24 22Z" fill="#3d8b37"/>
+        <path d="M8 40 Q24 34 40 40" stroke="#8b5a2b" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">Home Garden</div>
+        <div class="brand-sub">Your planting planner</div>
+      </div>
+      <button class="loc-btn" data-act="loc-open" title="Change where your garden is">📍 <span id="loc-name">Canterbury</span> <small>change</small></button>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="#today">🌤️ Today</a>
+      <a href="#planner">🔁 Succession planner</a>
+      <a href="#plan">📅 Planting calendar</a>
+      <a href="#garden">🪴 My garden</a>
+      <a href="#calendar">🗓️ Sowing windows</a>
+      <a href="#guide">📖 Crop guide</a>
+      <a href="#about">ℹ️ How it works</a>
+    </nav>
+  </header>
+
+  <main id="view" class="wrap"></main>
+
+  <footer class="foot wrap">
+    <span>Sowing windows: <a href="https://www.plantingseason.co.nz/grow/canterbury/" target="_blank" rel="noopener">Planting Season (Canterbury)</a>
+      and <a href="https://tuigarden.co.nz/planting-calendar/?region=Canterbury" target="_blank" rel="noopener">Tui planting calendar</a>.
+      Yields are estimates; adjust them to suit your garden.</span>
+    <span>Your plan is saved in this browser.</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/extras.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/climate.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/garden.js"></script>
+</body>
+</html>
