@@ -49,3 +49,7 @@ Data gathered December 2026. Yields per plant and household amounts are estimate
 * `js/extras.js`: perennial herbs, care jobs (trim, pinch, divide) and the how-to-grow guide for every crop
 * `js/climate.js`: location lookup and the climate rules that build a local calendar
 * `js/garden.js`: growing log, garden map and the location picker
+
+---
+
+© 2026 Art. All rights reserved. This code is not licensed for reuse, copying or redistribution.
